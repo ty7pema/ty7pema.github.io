@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>熊猫视频在线免费观看网站_高清影视免费观看平台_熊猫视频在线观看</title>
+<meta name="description" content="熊猫视频在线免费观看网站，提供高清影视资源在线播放，涵盖电影、剧集、纪录片与综艺，免注册即可观看，支持多端流畅播放与清晰分类筛选。">
+<meta name="keywords" content="熊猫视频在线免费观看网站,高清影视免费观看,熊猫视频在线观看">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2f9e7e;
+  --brand-soft:#e6f4ef;
+  --ink:#16302a;
+  --ink-2:#3f5a53;
+  --muted:#6b837c;
+  --line:#d5e6df;
+  --bg:#f6fbf9;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(23,70,58,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-2);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,3.6vw,2.6rem);}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:700;font-size:1.15rem;color:var(--brand);}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 4px var(--brand-soft);}
+nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+nav.main a{font-size:.95rem;color:var(--ink-2);padding:.3rem 0;border-bottom:2px solid transparent;}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-bottom-color:var(--brand-2);outline:none;}
+.nav-actions{display:flex;align-items:center;gap:.6rem;}
+.search-box{position:relative;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem .9rem .5rem 2rem;
+  font-size:.9rem;background:#fff;width:200px;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-soft);border-color:var(--brand-2);}
+.search-box::before{content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--muted);}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;border-radius:999px;padding:.55rem 1.2rem;font-size:.92rem;
+  background:var(--brand);color:#fff;cursor:pointer;transition:.2s;
+  font-family:inherit;
+}
+.btn:hover{background:var(--brand-2);transform:translateY(-1px);}
+.btn.ghost{background:transparent;color:var(--brand);border:1px solid var(--brand-2);}
+.btn.ghost:hover{background:var(--brand-soft);}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;font-size:1.2rem;padding:.3rem .7rem;cursor:pointer;color:var(--brand);}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eaf7f2 0%,#f6fbf9 55%,#e3f2ec 100%);
+  padding:3.4rem 0 2.8rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;
+  border-radius:50%;background:radial-gradient(circle,rgba(47,158,126,.18),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;}
+.eyebrow{display:inline-block;background:var(--brand-soft);color:var(--brand);font-size:.82rem;padding:.3rem .9rem;border-radius:999px;margin-bottom:1rem;}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:52ch;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transform:rotate(-1.2deg);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;list-style:none;padding:0;}
+.stats li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem;text-align:center;}
+.stats b{display:block;font-size:1.35rem;color:var(--brand);}
+.stats span{font-size:.82rem;color:var(--muted);}
+
+/* sections */
+section.block{padding:3.2rem 0;}
+.section-head{max-width:70ch;margin-bottom:2rem;}
+.section-head h2{margin-bottom:.4rem;}
+.section-head p{color:var(--muted);}
+
+/* film grid */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(23,70,58,.14);border-color:var(--brand-2);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.card-body h3{margin:0;}
+.tag{display:inline-block;font-size:.75rem;background:var(--brand-soft);color:var(--brand);padding:.15rem .6rem;border-radius:999px;margin-right:.3rem;}
+.card-meta{font-size:.82rem;color:var(--muted);}
+.card-actions{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.7rem;}
+.icon-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-tip{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center;}
+
+/* feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:.2s;
+}
+.feature:hover{border-color:var(--brand-2);box-shadow:var(--shadow);}
+.feature .ic{
+  flex:0 0 42px;height:42px;border-radius:12px;background:var(--brand-soft);
+  display:grid;place-items:center;color:var(--brand);font-weight:700;
+}
+.feature h3{margin:0 0 .3rem;font-size:1.05rem;}
+.feature p{margin:0;font-size:.93rem;}
+
+/* guide / steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:.9rem;
+}
+.step h3{font-size:1rem;margin:.6rem 0 .3rem;}
+.step p{font-size:.88rem;margin:0;}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px;}
+.faq-q .ar{transition:.25s;color:var(--brand-2);}
+.faq-q[aria-expanded="true"] .ar{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.2rem 1rem;margin:0;font-size:.93rem;color:var(--ink-2);}
+
+/* news */
+.news-list{display:grid;gap:1rem;}
+.news{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.3rem;transition:.2s;}
+.news:hover{border-color:var(--brand-2);background:#fbfefc;}
+.news time{font-size:.8rem;color:var(--muted);}
+.news h3{font-size:1.02rem;margin:.2rem 0 .3rem;}
+.news p{margin:0;font-size:.9rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#fff;border-radius:var(--radius);padding:2.4rem;display:flex;
+  flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.4rem;
+}
+.cta-band h2{color:#fff;margin:0 0 .4rem;}
+.cta-band p{color:#e9f7f1;margin:0;}
+.cta-band .btn{background:#fff;color:var(--brand);}
+.cta-band .btn:hover{background:var(--brand-soft);}
+
+/* footer */
+footer.site{background:#0f2b24;color:#c9e2d9;padding:2.8rem 0 1.6rem;margin-top:3rem;}
+footer.site a{color:#a8d3c4;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+footer .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8fb8aa;text-align:center;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+/* top button */
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.25s;z-index:120;
+}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{background:var(--brand-2);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{transform:none;}
+  .grid-cards{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 0;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:0;padding:0 5vw;}
+  nav.main li{border-bottom:1px solid var(--line);}
+  nav.main a{display:block;padding:.75rem 0;border-bottom:none;}
+  .menu-toggle{display:inline-block;}
+  .search-box input{width:130px;}
+  .grid-cards{grid-template-columns:1fr;}
+  .feature-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-band{padding:1.6rem;flex-direction:column;align-items:flex-start;}
+  .stats{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:480px){
+  .nav-actions .btn.ghost{display:none;}
+  .search-box input{width:110px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="熊猫视频在线免费观看网站首页"><span class="dot"></span>熊猫视频在线免费观看网站</a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">影视片库</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索影视内容" aria-label="搜索影视内容">
+      </div>
+      <button class="btn ghost" type="button" id="shareBtn">分享</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开或收起导航" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">高清 · 免注册 · 多端同步</span>
+        <h1>熊猫视频在线免费观看网站</h1>
+        <p class="lead">熊猫视频在线免费观看网站聚合电影、剧集、纪录片与综艺等丰富内容，提供清晰流畅的在线播放体验。无需复杂注册流程，打开浏览器即可进入片库，按类型、地区、年份快速筛选，随时找到想看的高清影视作品。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#library">进入影视片库</a>
+          <a class="btn ghost" href="#guide">查看观看指南</a>
+        </div>
+        <ul class="stats">
+          <li><b>12,000+</b><span>在线影视资源</span></li>
+          <li><b>1080P</b><span>主流清晰度</span></li>
+          <li><b>多端</b><span>电脑手机平板</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="熊猫视频在线免费观看网站影视片库在线播放界面示意图" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section class="block" id="library">
+    <div class="container">
+      <div class="section-head">
+        <h2>影视片库精选推荐</h2>
+        <p>片库按题材与观影场景归类，覆盖院线电影、热门剧集、自然纪录片与轻松综艺。熊猫视频在线免费观看网站持续更新片单，帮助你用更少的时间找到更合适的内容。</p>
+      </div>
+      <div class="grid-cards" id="cardGrid">
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="影院银幕与观众席位，对应熊猫视频在线免费观看网站电影频道" loading="lazy">
+          <div class="card-body">
+            <h3>高清电影专区</h3>
+            <p class="card-meta"><span class="tag">电影</span><span class="tag">剧情</span>2026 · 1080P</p>
+            <p>收录都市剧情、悬疑推理、家庭温情等类型影片，支持按年份与口碑排序浏览。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♥ 喜欢 <span>128</span></button>
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=70" alt="客厅沙发与电视观影场景，对应熊猫视频在线免费观看网站剧集频道" loading="lazy">
+          <div class="card-body">
+            <h3>热播剧集连看</h3>
+            <p class="card-meta"><span class="tag">剧集</span><span class="tag">连载</span>2026 · 高清</p>
+            <p>都市情感、古装传奇与职场群像剧集集中呈现，剧集页支持逐集切换与进度记忆。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♥ 喜欢 <span>96</span></button>
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="自然风光山川纪录片画面，对应熊猫视频在线免费观看网站纪录片频道" loading="lazy">
+          <div class="card-body">
+            <h3>自然纪录片</h3>
+            <p class="card-meta"><span class="tag">纪录片</span><span class="tag">自然</span>2026 · 4K</p>
+            <p>山川、海洋与野生动物题材纪录片，画质细腻，适合大屏观看与家庭共赏。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♥ 喜欢 <span>211</span></button>
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1527224857830-43a7acc85260?auto=format&fit=crop&w=700&q=70" alt="轻松综艺节目现场灯光舞台，对应熊猫视频在线免费观看网站综艺频道" loading="lazy">
+          <div class="card-body">
+            <h3>轻松综艺</h3>
+            <p class="card-meta"><span class="tag">综艺</span><span class="tag">生活</span>2026 · 高清</p>
+            <p>生活观察、音乐竞演与旅行真人秀，节奏轻快，适合碎片时间放松观看。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♥ 喜欢 <span>74</span></button>
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="电影院放映机光束与幕布，对应熊猫视频在线免费观看网站经典片单" loading="lazy">
+          <div class="card-body">
+            <h3>经典片单回顾</h3>
+            <p class="card-meta"><span class="tag">经典</span><span class="tag">片单</span>长期精选</p>
+            <p>编辑整理的口碑片单，按主题串联影片，适合系统性地回顾与补看。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♥ 喜欢 <span>153</span></button>
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="手机与平板多设备观影场景，对应熊猫视频在线免费观看网站多端播放" loading="lazy">
+          <div class="card-body">
+            <h3>多端流畅播放</h3>
+            <p class="card-meta"><span class="tag">体验</span><span class="tag">多端</span>全平台</p>
+            <p>电脑、手机与平板自适应播放页面，网络波动时自动调整清晰度，减少等待。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♥ 喜欢 <span>88</span></button>
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的内容，换个关键词试试，例如“电影”“剧集”“纪录片”。</p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="block" id="features">
+    <div class="container">
+      <div class="section-head">
+        <h2>熊猫视频在线观看的平台特色</h2>
+        <p>从播放流畅度到片库组织方式，平台围绕“看得顺、找得快、用得省心”打磨细节，让在线观看这件事更简单。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ic">清</div>
+          <div>
+            <h3>清晰度自适应</h3>
+            <p>根据当前网络状况在流畅、高清与超清之间自动切换，弱网环境下优先保证播放连续性，减少缓冲等待。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ic">筛</div>
+          <div>
+            <h3>多维度筛选</h3>
+            <p>按类型、地区、年份与热度组合筛选，片库结果实时更新，快速缩小范围，避免在长列表里反复翻找。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ic">记</div>
+          <div>
+            <h3>观看进度记忆</h3>
+            <p>同一浏览器内自动保留上次观看位置，下次打开剧集页面可直接续看，适合分多次追完一部作品。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ic">省</div>
+          <div>
+            <h3>轻量页面体验</h3>
+            <p>页面结构简洁，图片按需加载，移动端访问也不占用过多流量，打开速度与浏览体验保持平衡。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ic">荐</div>
+          <div>
+            <h3>主题片单推荐</h3>
+            <p>编辑按节日、情绪与题材整理片单，如“周末放松”“悬疑之夜”，帮助你在不确定看什么时快速做决定。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ic">护</div>
+          <div>
+            <h3>青少年观影提示</h3>
+            <p>部分内容附带适龄提示与题材说明，家长可据此安排家庭观看计划，营造更健康的家庭观影氛围。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="block" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <h2>在线观看指南：四步进入影视世界</h2>
+        <p>熊猫视频在线免费观看网站的使用流程保持简洁，从进入首页到开始播放只需几个步骤，新用户也能快速上手。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>打开网站首页</h3>
+          <p>通过浏览器访问首页，在顶部导航查看片库、特色与动态栏目，了解当前更新的影视内容。</p>
+        </div>
+        <div class="step">
+          <h3>使用搜索或筛选</h3>
+          <p>输入片名关键词，或在片库中按类型与年份筛选，页面会即时给出匹配结果与提示。</p>
+        </div>
+        <div class="step">
+          <h3>选择清晰度播放</h3>
+          <p>进入播放页后可手动切换清晰度，网络良好时选择高清，移动数据下建议选择流畅模式。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与续看</h3>
+          <p>喜欢的作品可点击收藏标记，下次访问时从收藏状态与观看进度快速回到上次位置。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="block" id="news">
+    <div class="container">
+      <div class="section-head">
+        <h2>最新影视动态与片库更新</h2>
+        <p>片库与专题内容保持定期更新，以下为近期与熊猫视频在线免费观看网站相关的内容观察与更新说明。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>冬季家庭观影片单上线</h3>
+          <p>片库新增冬季主题片单，涵盖温情剧情、自然纪录片与合家欢动画，适合周末晚间与家人一同观看，专题页支持一键跳转到对应分类。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>播放页清晰度切换优化</h3>
+          <p>播放器调整了清晰度切换逻辑，切换过程更平滑，弱网环境下画面恢复速度提升，减少中途卡顿对观看情绪的打断。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>纪录片频道分类细化</h3>
+          <p>纪录片内容按自然、人文、科技与美食四个方向重新归类，用户可以通过筛选快速定位偏好的题材，减少浏览时间。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>移动端片库排序体验改进</h3>
+          <p>移动端片库列表调整了卡片间距与按钮位置，收藏与喜欢操作更易点击，长列表滚动时保持流畅，适配小屏阅读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问题解答</h2>
+        <p>关于熊猫视频在线免费观看网站的使用方式与播放体验，这里整理了用户常问的几个问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看影视内容需要注册账号吗？<span class="ar">▾</span></button>
+          <div class="faq-a"><p>浏览片库与在线播放无需复杂注册，打开页面即可使用搜索、筛选与收藏标记功能。收藏状态保存在当前浏览器中，更换设备后需要重新标记。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放时出现缓冲应该怎么处理？<span class="ar">▾</span></button>
+          <div class="faq-a"><p>可以先在播放器中把清晰度切换到流畅档位，或暂停片刻等待缓存。如果使用移动数据，建议在信号稳定的位置观看，避免频繁切换网络。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片库内容多久更新一次？<span class="ar">▾</span></button>
+          <div class="faq-a"><p>片库保持周期性更新，电影与剧集分类通常每周补充新内容，纪录片与综艺按月整理专题。首页动态栏目会同步说明最近的更新方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以在手机和平板上观看吗？<span class="ar">▾</span></button>
+          <div class="faq-a"><p>页面采用响应式布局，手机、平板与电脑均可正常访问。移动端导航可折叠，片库卡片会按屏幕宽度自动排列，播放区域随窗口自适应。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到想看的类型？<span class="ar">▾</span></button>
+          <div class="faq-a"><p>可以使用顶部搜索框输入片名或题材关键词，也可以在片库中结合标签筛选。搜索结果会即时反馈，未匹配时会给出重新搜索的提示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>现在就开始熊猫视频在线观看</h2>
+          <p>进入片库挑选一部作品，享受清晰流畅的在线播放体验。</p>
+        </div>
+        <a class="btn" href="#library">浏览片库</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>熊猫视频在线免费观看网站</h3>
+        <p style="color:#a8d3c4;font-size:.9rem;">专注于高清影视在线播放与片库整理，提供电影、剧集、纪录片与综艺的浏览与推荐服务，让在线观看更加省心。</p>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#library">高清电影</a></li>
+          <li><a href="#library">热播剧集</a></li>
+          <li><a href="#library">自然纪录片</a></li>
+          <li><a href="#library">轻松综艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#news">最新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于平台</h3>
+        <ul>
+          <li><a href="#top">网站首页</a></li>
+          <li><a href="#features">播放说明</a></li>
+          <li><a href="#faq">内容更新</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 熊猫视频在线免费观看网站 · 本页面内容为影视信息展示与观影引导</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle=document.getElementById('menuToggle');
+  var mainNav=document.getElementById('mainNav');
+  menuToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput=document.getElementById('searchInput');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  searchInput.addEventListener('input',function(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var text=card.textContent.toLowerCase()+' '+card.querySelector('img').alt.toLowerCase();
+      var show=!q||text.indexOf(q)>-1;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible===0?'block':'none';
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10)||0;
+      var liked=btn.classList.toggle('active');
+      span.textContent=liked?n+1:n-1;
+      toast(liked?'已标记喜欢':'已取消喜欢');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var fav=btn.classList.toggle('active');
+      btn.textContent=fav?'★ 已收藏':'☆ 收藏';
+      toast(fav?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      var panel=q.nextElementSibling;
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      panel.style.maxHeight=expanded?'0px':panel.scrollHeight+'px';
+    });
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制，可粘贴分享');
+      }).catch(function(){
+        toast('请复制浏览器地址栏链接进行分享');
+      });
+    }else{
+      toast('请复制浏览器地址栏链接进行分享');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"熊猫视频在线免费观看网站",
+  "url":"https://www.example-panda-video.com/",
+  "description":"熊猫视频在线免费观看网站，提供高清影视资源在线播放，涵盖电影、剧集、纪录片与综艺，支持多端流畅播放与分类筛选。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"熊猫视频在线免费观看网站",
+    "description":"专注高清影视在线播放与片库整理的品牌平台"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example-panda-video.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
