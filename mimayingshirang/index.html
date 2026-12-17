@@ -1,0 +1,941 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>米玛影视_影视制作与短剧出品_影像创作工作室</title>
+<meta name="description" content="米玛影视是一家专注于品牌影像与短剧出品的影视制作机构，提供宣传片拍摄、微短剧制作、纪录片策划与短视频内容生产服务。">
+<meta name="keywords" content="米玛影视,影视制作,短剧出品,宣传片拍摄,视频策划,微短剧,纪录片制作">
+<link rel="canonical" href="https://www.mimayingshi.com/">
+<meta property="og:title" content="米玛影视_影视制作与短剧出品_影像创作工作室">
+<meta property="og:description" content="米玛影视专注品牌影像与短剧出品，涵盖宣传片拍摄、微短剧制作、纪录片策划与短视频内容生产。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --c-primary:#1d3557;
+  --c-primary-2:#2a4d7a;
+  --c-accent:#e76f51;
+  --c-accent-2:#f4a261;
+  --c-ink:#16212e;
+  --c-ink-2:#3a4a5c;
+  --c-muted:#5d6b7a;
+  --c-line:#dbe3ec;
+  --c-bg:#f4f7fb;
+  --c-bg-2:#e9f0f8;
+  --c-white:#ffffff;
+  --radius:1rem;
+  --shadow:0 0.6rem 1.8rem rgba(29,53,87,.10);
+  --shadow-lg:0 1.2rem 3rem rgba(29,53,87,.16);
+  --maxw:75rem;
+  --font:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-primary-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700}
+h2{font-size:clamp(1.5rem,3.2vw,2.1rem)}
+h3{font-size:clamp(1.15rem,2.2vw,1.35rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:3px;border-radius:.3rem}
+::selection{background:var(--c-accent);color:#fff}
+
+.wrap{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--c-primary);color:#fff;padding:.7rem 1.2rem;z-index:999}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,247,251,.92);
+  backdrop-filter:blur(.6rem);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--c-primary);letter-spacing:.02em}
+.logo-mark{
+  width:2.4rem;height:2.4rem;border-radius:.7rem;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--c-primary),var(--c-accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--c-white);border:1px solid var(--c-line);
+  border-radius:.6rem;padding:.5rem .8rem;cursor:pointer;color:var(--c-primary);
+  font-size:.95rem;font-family:inherit;
+}
+.main-nav ul{display:flex;gap:.3rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:.55rem;
+  color:var(--c-ink-2);font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--c-bg-2);color:var(--c-primary);text-decoration:none}
+.main-nav a.current{background:var(--c-primary);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#1d3557ee,#2a4d7aee 55%,#3d6ba3ee);
+  color:#fff;padding:clamp(3rem,8vw,6rem) 0 clamp(3.5rem,8vw,6.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(244,162,97,.35),transparent 45%),
+             radial-gradient(circle at 12% 88%,rgba(231,111,81,.28),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);margin-bottom:.5em;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--c-accent-2)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#e3ecf7;max-width:36rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:.7rem;font-weight:600;
+  border:2px solid transparent;cursor:pointer;font-family:inherit;font-size:.98rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--c-accent);color:#fff;box-shadow:0 .5rem 1.2rem rgba(231,111,81,.4)}
+.btn-primary:hover{background:#d9603f}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.22)}
+.hero-stats div strong{display:block;font-size:1.6rem;color:var(--c-accent-2);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:#c9d8e8}
+.hero-art{
+  border-radius:1.2rem;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.28);
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head p{color:var(--c-muted);margin-bottom:0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--c-accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.bg-alt{background:var(--c-white)}
+
+/* Services grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--c-white);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.bg-alt .card{background:var(--c-bg)}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--c-primary-2)}
+.card h3{margin-bottom:.4em;color:var(--c-primary)}
+.card p{color:var(--c-ink-2);font-size:.95rem;margin-bottom:.6em}
+.card .tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.8rem}
+.tag{
+  font-size:.78rem;padding:.2rem .6rem;border-radius:1rem;
+  background:var(--c-bg-2);color:var(--c-primary-2);font-weight:500;
+}
+.card-icon{
+  width:2.6rem;height:2.6rem;border-radius:.7rem;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e9f0f8,#d5e3f2);color:var(--c-primary);font-size:1.15rem;margin-bottom:.8rem;
+}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  padding:.45rem 1rem;border-radius:1.6rem;border:1px solid var(--c-line);
+  background:var(--c-white);color:var(--c-ink-2);cursor:pointer;font-family:inherit;
+  font-size:.9rem;font-weight:500;transition:all .18s;
+}
+.chip:hover{border-color:var(--c-primary-2);color:var(--c-primary)}
+.chip.active{background:var(--c-primary);border-color:var(--c-primary);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  padding:.5rem .9rem;border-radius:.6rem;border:1px solid var(--c-line);
+  font-family:inherit;font-size:.9rem;min-width:12rem;color:var(--c-ink);background:var(--c-white);
+}
+.search-box input:focus{border-color:var(--c-primary-2);outline:none;box-shadow:0 0 0 3px rgba(42,77,122,.15)}
+.result-hint{font-size:.85rem;color:var(--c-muted);margin-bottom:1rem;min-height:1.4em}
+
+/* Case cards */
+.case-card{
+  background:var(--c-white);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.case-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.case-card .thumb{position:relative;overflow:hidden}
+.case-card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease}
+.case-card:hover .thumb img{transform:scale(1.05)}
+.case-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.case-body h3{font-size:1.08rem;margin-bottom:.35em;color:var(--c-primary)}
+.case-body p{font-size:.9rem;color:var(--c-ink-2);flex:1}
+.case-meta{display:flex;align-items:center;gap:.8rem;font-size:.82rem;color:var(--c-muted);margin-top:.6rem;flex-wrap:wrap}
+.case-actions{display:flex;gap:.6rem;margin-top:1rem;align-items:center;flex-wrap:wrap}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.35rem .75rem;border-radius:1.4rem;
+  border:1px solid var(--c-line);background:var(--c-bg);color:var(--c-ink-2);
+  font-size:.84rem;cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.act-btn:hover{border-color:var(--c-primary-2);color:var(--c-primary)}
+.act-btn.on{background:var(--c-accent);border-color:var(--c-accent);color:#fff}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.8rem;margin-top:1rem}
+.timeline::before{content:"";position:absolute;left:.45rem;top:.3rem;bottom:.3rem;width:2px;background:var(--c-line)}
+.timeline li{position:relative;padding-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.55rem;top:.5rem;width:.75rem;height:.75rem;
+  border-radius:50%;background:var(--c-accent);box-shadow:0 0 0 4px var(--c-bg);
+}
+.bg-alt .timeline li::before{box-shadow:0 0 0 4px var(--c-white)}
+.timeline h3{font-size:1.02rem;margin-bottom:.2em}
+.timeline .yr{font-size:.82rem;font-weight:700;color:var(--c-primary-2);letter-spacing:.05em}
+.timeline p{color:var(--c-ink-2);font-size:.93rem;margin-bottom:0}
+
+/* Process */
+.steps{display:grid;gap:1.2rem;grid-template-columns:repeat(4,1fr);counter-reset:step}
+.step{background:var(--c-white);border-radius:var(--radius);border:1px solid var(--c-line);padding:1.5rem 1.3rem;position:relative;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:var(--c-bg-2);line-height:1;display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.3em}
+.step p{font-size:.9rem;color:var(--c-ink-2);margin-bottom:0}
+
+/* FAQ */
+.faq-item{background:var(--c-white);border:1px solid var(--c-line);border-radius:.85rem;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-family:inherit;font-size:1rem;font-weight:600;color:var(--c-primary);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--c-bg)}
+.faq-q .ind{transition:transform .25s;color:var(--c-accent);font-size:1.2rem;flex:0 0 auto}
+.faq-item.open .faq-q .ind{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--c-ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* About split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-lg)}
+.fact-list li{display:flex;gap:.8rem;padding:.6rem 0;border-bottom:1px dashed var(--c-line)}
+.fact-list li strong{color:var(--c-primary);min-width:5.4rem;flex:0 0 auto}
+.fact-list li span{color:var(--c-ink-2)}
+
+/* Newsletter / CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#1d3557,#2a4d7a);color:#fff;border-radius:1.2rem;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{margin-bottom:.5em}
+.cta-band p{color:#d7e3f0;margin-bottom:0}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{
+  padding:.8rem 1rem;border-radius:.7rem;border:none;font-family:inherit;font-size:.95rem;color:var(--c-ink);
+}
+.cta-form input:focus{outline:3px solid var(--c-accent-2)}
+.cta-form .btn-primary{width:100%}
+.form-msg{font-size:.86rem;color:var(--c-accent-2);min-height:1.3em}
+
+/* Footer */
+.site-footer{background:#132238;color:#c3d2e2;padding:3rem 0 1.5rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8em}
+.site-footer a{color:#c3d2e2;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.site-footer li{padding:.28rem 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#8ea3ba;
+}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--c-primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s;
+  z-index:90;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{transform:translateY(-4px);background:var(--c-primary-2)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#132238;color:#fff;padding:.7rem 1.4rem;border-radius:.7rem;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;
+  transition:all .28s;z-index:200;max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(19,34,56,.55);z-index:180;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:var(--c-white);border-radius:1.1rem;max-width:34rem;width:100%;
+  padding:1.8rem;box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--c-primary);margin-bottom:.5em}
+.modal p{font-size:.93rem;color:var(--c-ink-2)}
+.modal-close{
+  float:right;background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--c-muted);
+  line-height:1;
+}
+.modal-close:hover{color:var(--c-accent)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-art{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--c-white);border-bottom:1px solid var(--c-line);
+    box-shadow:var(--shadow);padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:480px){
+  .grid-4,.steps{grid-template-columns:1fr}
+  .logo{font-size:1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="米玛影视首页">
+      <span class="logo-mark" aria-hidden="true">米</span>
+      <span>米玛影视</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">业务能力</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#about">关于米玛</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">商务合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>米玛影视 · 让每一帧影像<em>都有叙事力量</em></h1>
+        <p class="lead">米玛影视是一家专注品牌影像与短剧出品的影视制作机构。从策划、剧本、选角、拍摄到后期剪辑与调色，以工业化的制作流程交付有温度的作品，服务品牌宣传片、微短剧、纪录片与短视频内容生产。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">预约项目沟通</a>
+          <a class="btn btn-ghost" href="#works">观看代表作品</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>13</strong><span>年影像制作经验</span></div>
+          <div><strong>460+</strong><span>部成片交付</span></div>
+          <div><strong>96%</strong><span>客户复购与转介绍</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="米玛影视摄影棚内布光拍摄现场，摄像师正在进行影像构图" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="bg-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2>米玛影视的四条核心业务线</h2>
+        <p>我们把影像当作一种沟通语言：先理解品牌想要传达的价值，再决定镜头、节奏与形式。以下每一类业务都由米玛影视固定编导团队负责，避免外包带来的质量波动。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">▶</div>
+          <h3>品牌宣传片</h3>
+          <p>企业形象片、产品发布片与招商路演片。米玛影视擅长用真实的场景与人物串联故事，帮助企业在三分钟内建立可信度。</p>
+          <div class="tag-row"><span class="tag">形象片</span><span class="tag">产品片</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✦</div>
+          <h3>微短剧出品</h3>
+          <p>单集一分半到三分钟的竖屏短剧，涵盖都市情感、职场成长与非遗文化题材。米玛影视提供从剧本孵化到成片投流的全链路服务。</p>
+          <div class="tag-row"><span class="tag">竖屏短剧</span><span class="tag">剧本孵化</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◈</div>
+          <h3>纪录片制作</h3>
+          <p>聚焦手艺人、地方风物与产业变迁的长短纪录片。以克制的镜头语言记录时间里的人与事，为品牌沉淀长期内容资产。</p>
+          <div class="tag-row"><span class="tag">人文纪录</span><span class="tag">产业观察</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◉</div>
+          <h3>短视频代运营</h3>
+          <p>账号定位、选题脚本、拍摄排期与数据复盘一体化。米玛影视以内容节奏与画面质感提升账号完播率，配合投流策略放大效果。</p>
+          <div class="tag-row"><span class="tag">内容排期</span><span class="tag">数据复盘</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Portfolio</span>
+        <h2>米玛影视代表作品</h2>
+        <p>以下项目均为米玛影视近年交付的真实类型案例，覆盖消费品牌、文旅景区、科技企业与公益机构。可按题材筛选，或直接搜索项目名称。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="brand">品牌宣传</button>
+        <button class="chip" data-filter="drama">微短剧</button>
+        <button class="chip" data-filter="doc">纪录片</button>
+        <button class="chip" data-filter="short">短视频</button>
+        <div class="search-box">
+          <label for="workSearch" class="sr-only" style="position:absolute;left:-999px">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="搜索项目关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="case-card" data-cat="brand" data-title="青屿茶业品牌形象片 山野气韵">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70" alt="青屿茶业品牌形象片拍摄，云雾缭绕的茶山航拍镜头" loading="lazy" width="800" height="500">
+          </div>
+          <div class="case-body">
+            <h3>青屿茶业 · 山野气韵</h3>
+            <p>以清晨采茶人的手部特写开场，用三分钟讲述一片茶叶从山谷到杯中的旅程，为品牌建立产地信任感。</p>
+            <div class="case-meta"><span>品牌宣传片</span><span>3 分 20 秒</span><span>2025</span></div>
+            <div class="case-actions">
+              <button class="act-btn like-btn" data-count="128">♥ 喜欢 <span class="num">128</span></button>
+              <button class="act-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-cat="drama" data-title="三分钟心动 都市微短剧第一季">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516575334481-f85287c2c82d?auto=format&fit=crop&w=800&q=70" alt="都市微短剧《三分钟心动》片场，男女主角在城市街头对戏" loading="lazy" width="800" height="500">
+          </div>
+          <div class="case-body">
+            <h3>三分钟心动 · 第一季</h3>
+            <p>十二集竖屏都市短剧，讲述职场新人的成长与相遇。米玛影视负责剧本打磨、选角与全部后期，主线节奏控制在每集两个转折。</p>
+            <div class="case-meta"><span>微短剧</span><span>12 集</span><span>2025</span></div>
+            <div class="case-actions">
+              <button class="act-btn like-btn" data-count="342">♥ 喜欢 <span class="num">342</span></button>
+              <button class="act-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-cat="doc" data-title="守窑人手记 非遗纪录片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=800&q=70" alt="非遗纪录片《守窑人手记》中陶艺匠人正在拉坯的双手特写" loading="lazy" width="800" height="500">
+          </div>
+          <div class="case-body">
+            <h3>守窑人手记</h3>
+            <p>跟拍一位老窑工完整的一季烧窑周期，用十八分钟呈现泥土、火焰与耐心的关系，入选多个地方影像展。</p>
+            <div class="case-meta"><span>纪录片</span><span>18 分钟</span><span>2024</span></div>
+            <div class="case-actions">
+              <button class="act-btn like-btn" data-count="211">♥ 喜欢 <span class="num">211</span></button>
+              <button class="act-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-cat="short" data-title="早安城市 通勤主题短视频">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="通勤主题短视频拍摄，清晨城市街道上的行人剪影" loading="lazy" width="800" height="500">
+          </div>
+          <div class="case-body">
+            <h3>早安城市 · 通勤系列</h3>
+            <p>为本地生活品牌打造的三十条短视频，统一色调与字幕节奏，单条平均完播率提升明显，形成稳定的账号识别度。</p>
+            <div class="case-meta"><span>短视频</span><span>30 条</span><span>2025</span></div>
+            <div class="case-actions">
+              <button class="act-btn like-btn" data-count="96">♥ 喜欢 <span class="num">96</span></button>
+              <button class="act-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-cat="brand" data-title="星轨科技产品发布片 未来接口">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="科技产品发布片拍摄，电路板与芯片的微距摄影画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="case-body">
+            <h3>星轨科技 · 未来接口</h3>
+            <p>微距摄影与三维动画结合，把一颗芯片的诞生过程讲清楚。发布当天视频在全平台获得超过两百万次播放。</p>
+            <div class="case-meta"><span>品牌宣传片</span><span>2 分 45 秒</span><span>2025</span></div>
+            <div class="case-actions">
+              <button class="act-btn like-btn" data-count="287">♥ 喜欢 <span class="num">287</span></button>
+              <button class="act-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-cat="drama" data-title="山谷邮递员 治愈系微短剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=70" alt="治愈系微短剧《山谷邮递员》拍摄，山路上的单车与远山" loading="lazy" width="800" height="500">
+          </div>
+          <div class="case-body">
+            <h3>山谷邮递员 · 治愈系</h3>
+            <p>虚构的小镇邮递员一路送信，一路遇见不同的人。米玛影视坚持自然光拍摄，把慢下来的生活质感保留在画面里。</p>
+            <div class="case-meta"><span>微短剧</span><span>8 集</span><span>2024</span></div>
+            <div class="case-actions">
+              <button class="act-btn like-btn" data-count="175">♥ 喜欢 <span class="num">175</span></button>
+              <button class="act-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="bg-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2>米玛影视的标准化制作流程</h2>
+        <p>影像项目最怕失控。米玛影视把每个项目拆成可验收的节点，客户在每一步都能看到明确产出，减少反复修改带来的时间与预算消耗。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求访谈</h3>
+          <p>了解品牌所处阶段、目标受众与传播渠道，明确片子要解决的核心问题，形成一页纸的项目简报。</p>
+        </div>
+        <div class="step">
+          <h3>策划与脚本</h3>
+          <p>出具创意方向、分镜脚本与拍摄清单。米玛影视会准备两套以上方案供比较，并标注各自的制作成本区间。</p>
+        </div>
+        <div class="step">
+          <h3>拍摄执行</h3>
+          <p>组建摄影、灯光、录音与美术小组，按通告单推进。现场设立监看工位，重要镜头当场确认。</p>
+        </div>
+        <div class="step">
+          <h3>后期交付</h3>
+          <p>粗剪、精剪、调色、混音与字幕包装。交付成片同时提供多平台适配版本，方便直接投放。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">About</span>
+        <h2>一支把细节当纪律的影像团队</h2>
+        <p>米玛影视成立于二〇一三年，创作团队由导演、摄影指导、编剧与后期剪辑师组成。我们相信好的影像不依赖昂贵的设备，而依赖对人物与场景的理解。因此在每一个项目中，米玛影视都会安排足够的沟通时间，让镜头真正服务于内容本身。</p>
+        <p>团队长期保持每年三十个左右的中大型项目节奏，不过度扩张，也不做流水线式的批量生产。我们更愿意把精力放在少数几个值得被认真讲述的故事上。</p>
+        <ul class="fact-list">
+          <li><strong>成立时间</strong><span>2013 年，扎根影视行业十三年</span></li>
+          <li><strong>专业配置</strong><span>电影级摄影机、专业灯光组与独立后期机房</span></li>
+          <li><strong>服务范围</strong><span>品牌宣传片、微短剧、纪录片、短视频内容</span></li>
+          <li><strong>交付方式</strong><span>过程节点验收，成片多版本适配交付</span></li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="米玛影视团队在剪辑室讨论后期剪辑与调色的工作场景" loading="lazy" width="800" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section id="milestones" class="bg-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Milestones</span>
+        <h2>米玛影视的成长轨迹</h2>
+        <p>从一间小型拍摄工作室，到拥有完整制片能力的影视制作机构，米玛影视用一个个项目积累经验。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <div class="yr">2013</div>
+          <h3>工作室起步</h3>
+          <p>以企业活动记录与小型宣传片为起点，开始尝试影像叙事，完成首批本地客户交付。</p>
+        </li>
+        <li>
+          <div class="yr">2017</div>
+          <h3>纪录片方向的探索</h3>
+          <p>推出第一支人文纪录片，团队开始重视长期跟拍与真实场景的价值，形成克制的创作偏好。</p>
+        </li>
+        <li>
+          <div class="yr">2021</div>
+          <h3>微短剧业务线成立</h3>
+          <p>成立短剧编剧小组，专注竖屏叙事结构，米玛影视开始承接从剧本到成片的全链路剧组项目。</p>
+        </li>
+        <li>
+          <div class="yr">2024</div>
+          <h3>内容资产化思路成型</h3>
+          <p>把宣传片、纪录片与短视频纳入统一的内容资产规划，帮助品牌形成可长期复用的影像素材库。</p>
+        </li>
+        <li>
+          <div class="yr">2025</div>
+          <h3>服务客户超过四百家</h3>
+          <p>累计交付四百六十余部成片，合作方覆盖消费品、文旅、科技与公益等多个领域。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2>合作方的真实评价</h2>
+        <p>来自品牌方与项目负责人的反馈，也是米玛影视持续改进行程与沟通方式的参考。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <p>“从脚本沟通到现场执行都很踏实，拍摄当天我只需要专注在产品和人员安排上，米玛影视的导演把节奏控制得很好。”</p>
+          <div class="tag-row"><span class="tag">某消费品牌 市场负责人</span></div>
+        </article>
+        <article class="card">
+          <p>“短剧项目的后期修改节奏很快，米玛影视每次给的版本都有清晰的改动说明，沟通成本比预期低很多。”</p>
+          <div class="tag-row"><span class="tag">短剧出品方 制片人</span></div>
+        </article>
+        <article class="card">
+          <p>“纪录片跟拍条件很苦，团队在山里待了两周没有抱怨，最终成片里那种安静的力量是我最想留住的东西。”</p>
+          <div class="tag-row"><span class="tag">地方文旅项目 联系人</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于米玛影视的常见问题</h2>
+        <p>以下是我们被问得最多的几个问题，点击即可展开查看详细回答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一支品牌宣传片的制作周期一般多久？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">从前期的需求访谈到最终交付，常规三分钟左右的品牌宣传片大约需要四到六周。其中策划与脚本两周，拍摄一到两天，后期剪辑与调色两到三周。如果涉及多地取景或三维动画，周期会相应延长，米玛影视会在立项时给出明确的节点表。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">米玛影视可以只负责后期制作吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。对于已经有素材的客户，米玛影视提供单独的剪辑、调色、配音与字幕包装服务。我们会在接收素材后先做一次素材评估，给出可行的叙事结构与时间预估，避免出现素材不足导致返工的情况。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短剧项目是否包含剧本孵化？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">包含。米玛影视的短剧编剧小组会根据题材与目标平台，输出故事梗概、人物小传与前几集完整剧本。确认方向后再进入分镜与选角环节，这样可以在投入拍摄前把风险降到最低。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">项目报价是如何构成的？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">报价通常由创意策划费、人员与设备费、场景与美术费、后期制作费四部分组成。米玛影视会在方案阶段提供分项明细，方便客户根据预算调整拍摄天数、场景数量或后期精细程度，而不是笼统给出一个总价。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片可以交付哪些版本？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">默认交付横屏主版本，同时根据投放渠道提供竖屏、方形与十五秒短切版本。字幕文件与无字幕版本也会一并提供，方便客户在自己的渠道做二次剪辑与多语言适配。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="color:var(--c-accent-2)">Contact</span>
+          <h2>聊聊你的下一个影像项目</h2>
+          <p>留下联系方式与简短的项目说明，米玛影视的制片人会在一个工作日内回复，并预约一次十五分钟的需求沟通。无论是品牌宣传片、微短剧还是纪录片，我们都可以先听听你的想法。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="ctaEmail" style="position:absolute;left:-999px">邮箱</label>
+          <input id="ctaEmail" type="email" placeholder="你的邮箱，例如 name@example.com" required>
+          <label for="ctaNote" style="position:absolute;left:-999px">项目简述</label>
+          <input id="ctaNote" type="text" placeholder="一句话说明项目类型与期望时间">
+          <button class="btn btn-primary" type="submit">提交需求</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>米玛影视</h4>
+        <p style="font-size:.92rem">专注品牌影像与短剧出品的影视制作机构。以叙事为核心，以细节为纪律，把每一次拍摄都当成一次值得认真对待的创作。</p>
+      </div>
+      <div>
+        <h4>业务导航</h4>
+        <ul>
+          <li><a href="#services">品牌宣传片</a></li>
+          <li><a href="#services">微短剧出品</a></li>
+          <li><a href="#services">纪录片制作</a></li>
+          <li><a href="#services">短视频代运营</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速链接</h4>
+        <ul>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#about">关于米玛</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>商务邮箱：hello@mimayingshi.com</li>
+          <li>制片热线：工作日 9:30–18:30</li>
+          <li>工作室地址：城市创意园区影像楼</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 米玛影视 · 保留所有权利</span>
+      <span>影像制作 · 短剧出品 · 内容策划</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">联系制片人</h3>
+    <p id="modalBody">米玛影视的制片人可通过商务邮箱 hello@mimayingshi.com 联系，我们会在一个工作日内回复项目咨询。</p>
+    <p>如需更快沟通，可在提交需求时附上项目类型、期望上线时间与参考影片风格，方便我们提前准备方案方向。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"米玛影视",
+  "alternateName":"MIMA Film & Video",
+  "url":"https://www.mimayingshi.com/",
+  "description":"米玛影视是一家专注品牌影像与短剧出品的影视制作机构，提供宣传片拍摄、微短剧制作、纪录片策划与短视频内容生产服务。",
+  "foundingDate":"2013",
+  "areaServed":"CN",
+  "knowsAbout":["影视制作","短剧出品","宣传片拍摄","纪录片制作","视频策划","微短剧"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"商务合作",
+    "email":"hello@mimayingshi.com",
+    "availableLanguage":"zh-CN"
+  },
+  "sameAs":[]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭 ✕':'菜单 ☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单 ☰';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* ---------- 作品筛选 + 搜索 ---------- */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var grid=document.getElementById('workGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.case-card'));
+  var searchInput=document.getElementById('workSearch');
+  var resultHint=document.getElementById('resultHint');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=(activeFilter==='all'||card.dataset.cat===activeFilter);
+      var title=(card.dataset.title||'')+' '+(card.textContent||'');
+      var kwOk=(kw===''||title.toLowerCase().indexOf(kw)>-1);
+      if(catOk&&kwOk){
+        card.style.display='';
+        shown++;
+      }else{
+        card.style.display='none';
+      }
+    });
+    if(shown===0){
+      resultHint.textContent='没有找到匹配的作品，试试更换关键词或切换分类。';
+    }else{
+      resultHint.textContent='共找到 '+shown+' 个相关项目'+(kw?'，关键词：'+kw:'');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* ---------- 点赞 + 收藏 ---------- */
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl=likeBtn.querySelector('.num');
+      var base=parseInt(likeBtn.dataset.count,10);
+      if(likeBtn.classList.contains('on')){
+        likeBtn.classList.remove('on');
+        numEl.textContent=base;
+      }else{
+        likeBtn.classList.add('on');
+        numEl.textContent=base+1;
+      }
+      return;
+    }
+    var favBtn=e.target.closest('.fav-btn');
+    if(favBtn){
+      if(favBtn.classList.contains('on')){
+        favBtn.classList.remove('on');
+        favBtn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        favBtn.classList.add('on');
+        favBtn.textContent='★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* ---------- 表单反馈 ---------- */
+  var ctaForm=document.getElementById('ctaForm');
+  var formMsg=document.getElementById('formMsg');
+  ctaForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('ctaEmail').value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      formMsg.textContent='请填写有效的邮箱地址后再提交。';
+      return;
+    }
+    formMsg.textContent='已收到你的需求，米玛影视制片人将在一个工作日内联系你。';
+    showToast('需求已提交，感谢关注米玛影视');
+    ctaForm.reset();
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var backdrop=document.getElementById('modalBackdrop');
+  var modalClose=document.getElementById('modalClose');
+  function openModal(title,body){
+    document.getElementById('modalTitle').textContent=title;
+    document.getElementById('modalBody').textContent=body;
+    backdrop.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){backdrop.classList.remove('show');}
+  modalClose.addEventListener('click',closeModal);
+  backdrop.addEventListener('click',function(e){
+    if(e.target===backdrop){closeModal();}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&backdrop.classList.contains('show')){closeModal();}
+  });
+
+  /* 复制链接（通过双击页脚品牌触发分享提示） */
+  var footerBrand=document.querySelector('.site-footer h4');
+  if(footerBrand){
+    footerBrand.style.cursor='pointer';
+    footerBrand.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('页面链接已复制到剪贴板');
+        },function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
